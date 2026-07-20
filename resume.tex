@@ -38,19 +38,19 @@
 }
 
 \newlength{\listpostvertical}
-\setlength{\listpostvertical}{2ex}
+\setlength{\listpostvertical}{1ex}
 
 \geometry{letterpaper,left=.5in,right=.5in,top=0.5in,bottom=0.5in}
 \titleformat{\section}[hang]{}{}{0pt}{\raggedleft\textbf{\large #1}}[\vspace*{0.5ex}\titlerule]
 \titleformat{\subsection}[hang]{}{}{0pt}{\raggedleft\textbf{#1}}[\vspace*{0.5ex}\titlerule]
 \begin{document}
-\titlespacing*{\section}{0pt}{1ex}{2ex}
+\titlespacing*{\section}{0pt}{1ex}{1ex}
 \titlespacing*{\subsection}{0pt}{1ex}{2ex}
 
 \begin{center}
 { \fontsize{0.6in}{0in}\selectfont Nathan Nelson } \\
 \vspace{1ex}
-{\large OSU-Cascades Computer Science Graduate} \\
+{\large Software Engineer} \\
 \vspace{1ex}
 \makebox[\linewidth][s]{
 \parbox{0.33\linewidth}{\centering \href{mailto:nathan@ratitack.dev}{\texttt{nathan@ratitack.dev}}}
@@ -68,53 +68,47 @@
 \triline{\textbf{Computer Science, B.S.}}{Oregon State University - Cascades}{Sep 2022 - Aug 2025}
 
 \begin{itemize}[nosep]
-\item Academic Excellence: Cum Laude
-\item Clubs: VP of Hacker Refactor (ACM-W) Computer Science Club
-\item Relevant Coursework: Computer Architecture \& Assembly, Operating Systems, 
-    Technical Writing, Elements of Discrete Mathematics, Statistics for Engineers 
-
+\item Cum Laude; VP of Hacker Refactor (ACM-W) Computer Science Club.
+\item Relevant Coursework: Computer Architecture \& Assembly, Operating Systems, Discrete Math, Statistics for Engineers
 \end{itemize}
 \vspace{\listpostvertical}
 
 \triline{\textbf{Computer Science, A.S. (transferred)}}{Foothill College, Los Altos Hills}{Jan 2019 - Sep 2021}
 
 \begin{itemize}[nosep]
-\item Academic Excellence: STEM Core Participant, Dean’s List Honoree
-\item Clubs: Artificial Intelligence and Statistics Club
-\item Relevant Coursework: Linux Shell Programming, Introduction to 
-    Amazon Web Services Cloud Computing, Introduction to Linux \& Unix, 
-    Advanced Data Structures \& Algorithms in Python, Introduction to Database Management Systems, Data Visualization
+\item STEM Core Participant \& Dean’s List Honoree; coursework in AWS Cloud Computing, Data Structures \& Algorithms, and Database Management Systems.
 \end{itemize}
 
 
 \section{Work Experience}
 
+\triline{\textbf{Software Engineer}}{Lexara, Remote}{Dec 2025 - Present}
+\begin{itemize}[nosep]
+\item Core contributor (690+ commits) to Lexara's TypeScript, Cloudflare-native legal-tech platform --- an Astro/Workers firm console and an AI client-intake chatbot on Durable Objects and Claude AI.
+\item Built the Volunteer Lawyers Project intake pipeline end-to-end: a 300\%-federal-poverty-line eligibility classifier, an org-centric referral engine (decision tree + RAG over Cloudflare R2/AutoRAG), AI-generated referral emails, and grant-ready reporting with CSV export.
+\item Built data and workflow systems on Cloudflare D1 (SQLite) and Durable Objects --- conversation lifecycle/event tracking, multi-role access control, and 70+ versioned migrations with CI schema-drift detection.
+\item Integrated Auth0, Mailgun, and CRM connectors (Monday.com, PracticePanther, Clio) via OAuth with AES-GCM credential encryption; built the GitHub Actions CI/CD pipeline and migrated the test suite to Playwright + Vitest.
+\end{itemize}
+\vspace{\listpostvertical}
+
 \triline{\textbf{Google Cellular Operations Technician}}{Astreya, Mountain View}{Oct 2017 - Feb 2018}
 \begin{itemize}[nosep]
-\item Administered the maintenance, inventory, and deployment for thousands of Google’s refurbished corporate cellular devices for the Mountain View region. 
-\item Overhauled weekly audit and documentation best practices of cellular inventory to ensure accurate and honest reporting. 
+\item Managed the maintenance, inventory, and deployment of thousands of Google’s refurbished corporate cellular devices, overhauling weekly audit and documentation practices to ensure accurate reporting.
 \item Provided technical support and customer service to 100+ users weekly via tickets, chat support, and walk-ins.
-
 \end{itemize}
 \vspace{\listpostvertical}
 
 \triline{\textbf{Technical Support Analyst \& \\ End User Trainer}}{Intermountain Healthcare, Salt Lake City}{Jul 2015 - Jul 2017}
-\vspace{\listpostvertical}
-
 \begin{itemize}[nosep]
-\item Supplied remote technical support to Intermountain Healthcare’s 
-    40,000 employees for a wide range of internal products, tools, and services.
-\item Coordinated a team of three staff members after hours for Incident Management
-     and compiled daily statistics of call volume for the service.
-\item Trained thirty Physicians and Nurse Practitioners in the use of iCentra, 
-    an electronic medical records application based on Cerner Millennium.
+\item Supplied remote technical support to Intermountain Healthcare’s 40,000 employees and coordinated a three-person after-hours Incident Management team.
+\item Trained thirty Physicians and Nurse Practitioners in the use of iCentra, an electronic medical records application based on Cerner Millennium.
 \end{itemize}
 
 \section{Projects}
 
 \publication%
     {
-    \textbf{ 
+    \textbf{
     \href{https://github.com/natitack/build-it}%
           {Github @natitack/build-it:}} Identifies permitted uses for properties within the Bend UGB}%
 
@@ -123,7 +117,7 @@
     \\
 \publication%
     {
-    \textbf{ 
+    \textbf{
     \href{https://github.com/natitack/PaletteFlow}%
           {Github @natitack/PaletteFlow:}} Web application to generate brand identities for websites}%
 
@@ -134,9 +128,9 @@
 
     \triline{\textbf{Bend Planning Commissioner}}{Bend, Oregon}{ 2024 - Present}
     \vspace{\listpostvertical}
-    
+
     \begin{itemize}[nosep]
-    \item Verifies projects comply with city code and that code is applied consistently and fairly. Provides recommendations on code amendments, master plans, and other initiatives to City Council
+    \item Verify projects comply with city code and advise City Council on code amendments, master plans, and other land-use initiatives.
     \end{itemize}
 
     \vspace{\listpostvertical}
@@ -144,20 +138,17 @@
 
     \triline{\textbf{Bend YIMBY Lead}}{Bend, Oregon}{2021 - 2024}
     \begin{itemize}[nosep]
-    \item Affordable Housing, Transportation, and sustainable community advocate. 
-    \item Orchestrated events within the organization and in collaboration with local groups, fostering community engagement
-    
+    \item Affordable-housing, transportation, and sustainability advocate; organized events with local groups to foster community engagement.
     \end{itemize}
     \vspace{\listpostvertical}
-    
+
 
 
 \section{Technical Experience}
 
 \begin{trivlist}
-    \item \textbf{Languages:} Python, Javascript, C, Dart, Java, Kotlin, R, SQL, MongoDB, TypeScript
-    \item \textbf{Frameworks/Development Tools:} Amazon Web Services, DynamoDB, S3, Firebase, Bash, Flutter, Git, GitHub, MySQL, React, JSON
-    \item \textbf{Workflow/Other:} ServiceNow, Android Studio, Google Workspace, Joplin, Jupyter Notebook, Linux, Markdown, Microsoft 365, Obsidian, PyCharm, Test Driven Development, 
-    Vim, Visual Studio Code
+    \item \textbf{Languages:} Python, Javascript, TypeScript, C, Dart, Java, Kotlin, R, SQL, MongoDB
+    \item \textbf{Frameworks/Development Tools:} Cloudflare (Workers, Durable Objects, D1, R2), Astro, Node.js, Auth0, REST APIs, Amazon Web Services, Bash, Flutter, Git, GitHub, MySQL, React
+    \item \textbf{Workflow/Other:} GitHub Actions (CI/CD), Playwright, Vitest, Wrangler, Jupyter Notebook, Linux, Markdown, Test Driven Development, Vim, Visual Studio Code
 \end{trivlist}
 \end{document}
