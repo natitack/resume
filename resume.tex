@@ -76,35 +76,42 @@
 \triline{\textbf{Computer Science, A.S. (transferred)}}{Foothill College, Los Altos Hills}{Jan 2019 - Sep 2021}
 
 \begin{itemize}[nosep]
-\item STEM Core Participant \& Dean’s List Honoree; coursework in AWS Cloud Computing, Data Structures \& Algorithms, and Database Management Systems.
+\item STEM Core Participant \& Dean's List Honoree; coursework in AWS, Data Structures \& Algorithms, and Databases.
 \end{itemize}
 
 
 \section{Work Experience}
 
-\triline{\textbf{Software Engineer}}{Lexara, Remote}{Dec 2025 - Present}
+\triline{\textbf{Software Engineer (Part-time)}}{Lexara, Remote}{Dec 2025 - Jul 2026}
 \begin{itemize}[nosep]
-\item Core contributor (690+ commits) to Lexara's TypeScript, Cloudflare-native legal-tech platform --- an Astro/Workers firm console and an AI client-intake chatbot on Durable Objects and Claude AI.
-\item Built the Volunteer Lawyers Project intake pipeline end-to-end: a 300\%-federal-poverty-line eligibility classifier, an org-centric referral engine (decision tree + RAG over Cloudflare R2/AutoRAG), AI-generated referral emails, and grant-ready reporting with CSV export.
-\item Built data and workflow systems on Cloudflare D1 (SQLite) and Durable Objects --- conversation lifecycle/event tracking, multi-role access control, and 70+ versioned migrations with CI schema-drift detection.
-\item Integrated Auth0, Mailgun, and CRM connectors (Monday.com, PracticePanther, Clio) via OAuth with AES-GCM credential encryption; built the GitHub Actions CI/CD pipeline and migrated the test suite to Playwright + Vitest.
+\item Core engineer (1,000+ commits) on a Cloudflare legal-tech platform: firm console, AI intake chatbot, conflict checks.
+\item Built the Volunteer Lawyers Project program: poverty-line eligibility classifier, county-aware legal-aid referral routing (decision tree + RAG over R2), consent-gated sensitive fields, AI-written referral emails, and grant reporting.
+\item Hardened conflict detection on Cloudflare Workflows + Queues: Clio/PracticePanther contact matching with dedup and per-match provenance, plus OAuth token refresh with a distributed guard and AES-GCM-encrypted credentials.
+\item Built the GitHub Actions CI/CD with D1 schema-drift detection across 75+ migrations, the Playwright + Vitest suites, and a devcontainer meta-repo that bootstraps all $\sim$10 service repos in one step.
 \end{itemize}
 \vspace{\listpostvertical}
 
 \triline{\textbf{Google Cellular Operations Technician}}{Astreya, Mountain View}{Oct 2017 - Feb 2018}
 \begin{itemize}[nosep]
-\item Managed the maintenance, inventory, and deployment of thousands of Google’s refurbished corporate cellular devices, overhauling weekly audit and documentation practices to ensure accurate reporting.
-\item Provided technical support and customer service to 100+ users weekly via tickets, chat support, and walk-ins.
+\item Managed inventory and deployment of thousands of Google's refurbished corporate cellular devices, overhauled weekly audit and documentation practices, and supported 100+ users weekly via tickets, chat, and walk-ins.
 \end{itemize}
 \vspace{\listpostvertical}
 
-\triline{\textbf{Technical Support Analyst \& \\ End User Trainer}}{Intermountain Healthcare, Salt Lake City}{Jul 2015 - Jul 2017}
+\triline{\textbf{Tech Support Analyst \& EMR Trainer}}{Intermountain Healthcare, Salt Lake City}{Jul 2015 - Jul 2017}
 \begin{itemize}[nosep]
-\item Supplied remote technical support to Intermountain Healthcare’s 40,000 employees and coordinated a three-person after-hours Incident Management team.
-\item Trained thirty Physicians and Nurse Practitioners in the use of iCentra, an electronic medical records application based on Cerner Millennium.
+\item Supported Intermountain's 40,000 employees remotely, coordinated a three-person after-hours Incident Management team, and trained thirty physicians and nurse practitioners on the iCentra (Cerner) EMR.
 \end{itemize}
 
 \section{Projects}
+
+\triline{\textbf{build-it-2} --- multi-product web platform}{Personal Project}{Dec 2025 - Present}
+\begin{itemize}[nosep]
+\item Cloudflare Workers platform (16 workers, 13 shared packages, 9 containerized services incl. a Go backend) running an AI chat app, a fitness dashboard, a workout-log API, self-hosted observability, and natitack.dev.
+\item Each product is declared once in a typed manifest that generates its auth realm, routing, deploy order, and CI wiring.
+\item One API gateway with per-product Better Auth realms, signed service-to-service tokens, and fail-closed route allow-lists.
+\item 3,000+ commits and 2,100+ merged PRs, gated by 36 CI workflows, 780+ test files, and checks that fail on config drift.
+\end{itemize}
+\vspace{\listpostvertical}
 
 \publication%
     {
@@ -126,11 +133,10 @@
 
 \section{Volunteer Experience}
 
-    \triline{\textbf{Bend Planning Commissioner}}{Bend, Oregon}{ 2024 - Present}
-    \vspace{\listpostvertical}
+    \triline{\textbf{Bend Planning Commissioner}}{Bend, Oregon}{2024 - Present}
 
     \begin{itemize}[nosep]
-    \item Verify projects comply with city code and advise City Council on code amendments, master plans, and other land-use initiatives.
+    \item Review projects for code compliance; advise City Council on code amendments, master plans, and land use.
     \end{itemize}
 
     \vspace{\listpostvertical}
@@ -138,7 +144,7 @@
 
     \triline{\textbf{Bend YIMBY Lead}}{Bend, Oregon}{2021 - 2024}
     \begin{itemize}[nosep]
-    \item Affordable-housing, transportation, and sustainability advocate; organized events with local groups to foster community engagement.
+    \item Advocated for affordable housing, transportation, and sustainability; organized community events with local groups.
     \end{itemize}
     \vspace{\listpostvertical}
 
@@ -147,8 +153,8 @@
 \section{Technical Experience}
 
 \begin{trivlist}
-    \item \textbf{Languages:} Python, Javascript, TypeScript, C, Dart, Java, Kotlin, R, SQL, MongoDB
-    \item \textbf{Frameworks/Development Tools:} Cloudflare (Workers, Durable Objects, D1, R2), Astro, Node.js, Auth0, REST APIs, Amazon Web Services, Bash, Flutter, Git, GitHub, MySQL, React
-    \item \textbf{Workflow/Other:} GitHub Actions (CI/CD), Playwright, Vitest, Wrangler, Jupyter Notebook, Linux, Markdown, Test Driven Development, Vim, Visual Studio Code
+    \item \textbf{Languages:} TypeScript, JavaScript, Go, Python, C, Dart, Java, Kotlin, R, SQL, MongoDB
+    \item \textbf{Frameworks/Development Tools:} Cloudflare (Workers, Durable Objects, D1, R2, Queues, Workflows), Astro, React, Vite, Hono, Node.js, Better Auth, Auth0, Zod, Docker, pnpm/Turborepo, AWS, Bash, Flutter, Git, GitHub, MySQL
+    \item \textbf{Workflow/Other:} GitHub Actions (CI/CD), Playwright, Vitest, Wrangler, Jupyter, Linux, TDD, Vim, VS Code
 \end{trivlist}
 \end{document}
