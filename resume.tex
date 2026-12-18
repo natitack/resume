@@ -8,6 +8,7 @@
 \usepackage{enumitem}
 \usepackage{xcolor}
 
+\graphicspath{{assets/}}
 \pagenumbering{gobble}
 \setlength{\parindent}{0pt}
 
@@ -55,10 +56,10 @@
 \makebox[\linewidth][s]{
 \parbox{0.33\linewidth}{\centering \href{mailto:nathan@ratitack.dev}{\texttt{nathan@ratitack.dev}}}
 \parbox{0.33\linewidth}{\centering \href{http://github.com/natitack}{%
-    \raisebox{-0.5ex}{\includegraphics[height=1em]{github.eps}} %
+    \raisebox{-0.5ex}{\includegraphics[height=1em]{github}} %
     \texttt{@natitack}}}%
 \parbox{0.33\linewidth}{\centering \href{https://www.linkedin.com/in/nathanfnelson/}{%
-    \raisebox{-0.5ex}{\includegraphics[height=1em]{linkedin-bug.png}} %
+    \raisebox{-0.5ex}{\includegraphics[height=1em]{linkedin-bug}} %
     \texttt{@nathanfnelson}}}%
 }
 \end{center}
@@ -104,12 +105,12 @@
 
 \section{Projects}
 
-\triline{\textbf{build-it-2} --- multi-product web platform}{Personal Project}{Dec 2025 - Present}
+\triline{\textbf{\href{https://github.com/natitack/prequel}{prequel}} --- open-source Workers template}{Personal Project}{Dec 2025 - Present}
 \begin{itemize}[nosep]
-\item Cloudflare Workers platform (16 workers, 13 shared packages, 9 containerized services incl. a Go backend) running an AI chat app, a fitness dashboard, a workout-log API, self-hosted observability, and natitack.dev.
+\item Open-sourced (MIT) core of build-it-2, my private platform (16 workers, 9 containerized services incl. a Go backend) running an AI chat app, a fitness dashboard, a workout-log API, self-hosted observability, and natitack.dev.
 \item Each product is declared once in a typed manifest that generates its auth realm, routing, deploy order, and CI wiring.
-\item One API gateway with per-product Better Auth realms, signed service-to-service tokens, and fail-closed route allow-lists.
-\item 3,000+ commits and 2,100+ merged PRs, gated by 36 CI workflows, 780+ test files, and checks that fail on config drift.
+\item Zero-trust: only SPA hosts are public; the gateway and backends use service bindings, signed tokens, and passkey auth.
+\item 40+ executable checks gate CI, plus an agent-first dev container on GHCR. build-it-2: 3,000+ commits, 2,100+ PRs.
 \end{itemize}
 \vspace{\listpostvertical}
 

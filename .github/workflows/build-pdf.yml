@@ -1,0 +1,54 @@
+name: Build resume PDF
+
+on:
+  push:
+    branches: [main]
+    paths: &build-paths
+      - resume.tex
+      - assets/**
+      - "!assets/preview.png"
+      - scripts/build.sh
+      - .github/workflows/build-pdf.yml
+  pull_request:
+    paths: *build-paths
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-pdf-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build resume.pdf and preview (fails if not one page)
+        run: |
+          # Stamp the PDF with the commit time so unchanged sources rebuild byte-for-byte.
+          SOURCE_DATE_EPOCH=$(git log -1 --format=%ct)
+          export SOURCE_DATE_EPOCH FORCE_SOURCE_DATE=1
+          ./scripts/build.sh --preview
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: resume
+          path: |
+            resume.pdf
+            assets/preview.png
+
+      - name: Commit rebuilt PDF
+        if: github.event_name != 'pull_request'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f resume.pdf assets/preview.png
+          if git diff --cached --quiet; then
+            echo "PDF unchanged; nothing to commit."
+          else
+            git commit -m "Rebuild resume.pdf"
+            git push
+          fi
